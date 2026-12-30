@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-page-node-id="JHPohfFQlNFkcGSJpTfYzb">
+<head data-page-node-id="4g0Per8UkfseYPcQ0DSiC8">
+<meta charset="UTF-8" data-page-node-id="Ewsl1vD6y56Dg3OmivXT5z">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="X61QFyepFfjm1mopA23nTH">
+<title>沈阳方特跨年 · 12月31日游玩备忘</title>
+<style>
+  :root{
+    --bg:#faf8f3; --card:#ffffff; --ink:#2c3538; --muted:#697372; --faint:#9aa3a2;
+    --line:#e8e2d6; --line-soft:#f0ebe1;
+    --green:#336650; --green-dark:#264e3d; --green-soft:#eaf1ec;
+    --gold:#b9893d; --gold-light:#d4ab6a; --gold-soft:#f9f1e3;
+    --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.9;font-size:15px;-webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(rgba(185,137,61,.045) .6px,transparent .6px);background-size:18px 18px}
+
+  /* top nav */
+  .nav{position:sticky;top:0;z-index:50;background:rgba(250,248,243,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-in{max-width:840px;margin:0 auto;padding:0 30px;display:flex;align-items:center;gap:20px;height:48px;overflow-x:auto}
+  .nav .brand{font-family:var(--serif);font-size:14px;font-weight:600;color:var(--green);letter-spacing:1px;white-space:nowrap;flex-shrink:0}
+  .nav .brand::before{content:"✦";color:var(--gold);margin-right:7px;font-size:11px}
+  .nav .links{display:flex;gap:16px;white-space:nowrap}
+  .nav .links a{color:var(--muted);text-decoration:none;font-size:12.5px;transition:.2s}
+  .nav .links a:hover{color:var(--green)}
+
+  /* cover */
+  .cover{position:relative;height:460px;overflow:hidden;background:#1b2b33}
+  .cover img{width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block;transform:scale(1.01)}
+  .cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,30,34,.22) 0%,rgba(18,30,34,.03) 34%,rgba(20,34,38,.5) 72%,rgba(24,38,42,.86) 100%)}
+  .cover-frame{position:absolute;inset:16px;border:1px solid rgba(240,222,192,.28);border-radius:4px;z-index:2;pointer-events:none}
+  .cover-in{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;justify-content:flex-end;padding:0 52px 54px;max-width:840px;margin:0 auto;color:#fff}
+  .cover-in .en{font-size:10.5px;letter-spacing:4.5px;color:#e9d4b0;margin-bottom:18px;font-weight:500;text-transform:uppercase}
+  .cover-in .rule{width:44px;height:1px;background:var(--gold-light);margin-bottom:18px}
+  .cover-in h1{font-family:var(--serif);font-size:44px;font-weight:600;letter-spacing:3px;line-height:1.3;text-shadow:0 2px 20px rgba(0,0,0,.35)}
+  .cover-in .sub{margin-top:16px;font-size:14.5px;color:rgba(255,255,255,.9);max-width:540px;line-height:1.9;text-shadow:0 1px 10px rgba(0,0,0,.45);font-weight:300}
+  .cover-in .date{margin-top:22px;display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:2px;color:#f0dec0}
+  .cover-in .date::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold-light)}
+
+  .wrap{max-width:840px;margin:0 auto;padding:0 30px 0}
+
+  /* fact strip */
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:-30px;position:relative;z-index:5}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 12px;text-align:center;box-shadow:0 8px 26px rgba(44,53,56,.07)}
+  .fact .v{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--green);line-height:1.3}
+  .fact .l{font-size:11px;color:var(--muted);margin-top:5px;letter-spacing:1px}
+
+  /* highlight strip */
+  .moments{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+  .moment{background:linear-gradient(180deg,#fff 0%,#fcfaf5 100%);border:1px solid var(--line);border-radius:12px;padding:14px 14px 13px;position:relative;overflow:hidden}
+  .moment::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold)}
+  .moment .m-t{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--gold);letter-spacing:.5px}
+  .moment .m-n{font-size:13px;font-weight:600;margin-top:3px}
+  .moment .m-d{font-size:11.5px;color:var(--muted);margin-top:2px}
+
+  .sec{padding-top:48px;scroll-margin-top:60px}
+  .sec-h{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+  .sec-h .idx{font-family:var(--serif);font-size:14px;font-weight:600;color:#fff;background:var(--green);width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px rgba(51,102,80,.25)}
+  .sec-h h2{font-family:var(--serif);font-size:23px;font-weight:600;letter-spacing:1.5px;white-space:nowrap}
+  .sec-h .line{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent);position:relative}
+  .sec-h .line::after{content:"✦";position:absolute;right:0;top:-9px;color:var(--gold-light);font-size:10px;background:var(--bg);padding-left:8px}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 28px;box-shadow:0 3px 16px rgba(44,53,56,.035)}
+  .card + .card{margin-top:14px}
+  p{margin:9px 0}
+  ul,ol{margin:9px 0;padding-left:22px}
+  li{margin:7px 0}
+  b{font-weight:700;color:var(--ink)}
+  .muted{color:var(--muted);font-size:13.5px}
+
+  .tips{counter-reset:t;list-style:none;padding-left:0}
+  .tips li{position:relative;padding-left:40px;margin:14px 0}
+  .tips li:last-child{margin-bottom:2px}
+  .tips li::before{counter-increment:t;content:counter(t);position:absolute;left:0;top:3px;width:25px;height:25px;border-radius:50%;background:var(--green-soft);color:var(--green);font-family:var(--serif);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;border:1px solid #d4e4d9}
+
+  /* timeline */
+  .tl{list-style:none;padding-left:0;position:relative}
+  .tl::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:2px;background:linear-gradient(var(--green),var(--gold))}
+  .tl li{position:relative;padding:0 0 24px 38px}
+  .tl li:last-child{padding-bottom:2px}
+  .tl li::before{content:"";position:absolute;left:6px;top:10px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2.5px solid var(--green);box-shadow:0 0 0 3px var(--bg)}
+  .tl li.hi::before{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 4px var(--gold-soft)}
+  .tl .t{display:inline-block;font-size:12.5px;font-weight:700;color:var(--green);background:var(--green-soft);padding:2px 10px;border-radius:12px;font-variant-numeric:tabular-nums;letter-spacing:.4px}
+  .tl li.hi .t{color:var(--gold);background:var(--gold-soft)}
+  .tl .name{font-family:var(--serif);font-weight:600;font-size:16.5px;margin-left:10px;letter-spacing:.8px}
+  .tl .d{color:var(--muted);font-size:13.5px;margin-top:6px}
+
+  /* map gallery */
+  .map-frame{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 4px 20px rgba(44,53,56,.05)}
+  .map-title{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:14px;color:var(--green);letter-spacing:1px;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--line-soft)}
+  .map-title::before{content:"✦";color:var(--gold);font-size:11px}
+  .tabs{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}
+  .tabs button{border:1px solid var(--line);background:var(--bg);color:var(--muted);font-size:12.5px;padding:6px 14px;border-radius:20px;cursor:pointer;font-family:inherit;transition:.18s}
+  .tabs button.on{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 2px 8px rgba(51,102,80,.22)}
+  .tabs button:hover:not(.on){border-color:var(--green);color:var(--green)}
+  .viewer{position:relative;background:#eef2ea;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;min-height:300px}
+  .viewer img{display:block;width:100%;max-height:700px;object-fit:contain;cursor:zoom-in;transition:transform .3s}
+  .viewer .cap{position:absolute;left:14px;bottom:12px;background:rgba(255,255,255,.94);color:var(--ink);font-size:12px;padding:5px 11px;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.1)}
+  .thumbs{display:flex;gap:8px;margin-top:12px;overflow-x:auto;padding-bottom:4px}
+  .thumbs img{width:62px;height:92px;object-fit:cover;object-position:top;border-radius:8px;border:2px solid transparent;cursor:pointer;flex-shrink:0;opacity:.68;transition:.18s}
+  .thumbs img.on{border-color:var(--green);opacity:1}
+  .thumbs img:hover{opacity:1}
+
+  .legend{display:flex;flex-wrap:wrap;gap:12px 18px;margin-top:18px;font-size:13px;color:var(--muted)}
+  .legend span{display:flex;align-items:flex-start;gap:7px}
+  .legend .bullet{width:20px;height:20px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:700;margin-top:2px}
+  .legend .bullet.green{background:var(--green)}
+
+  /* walk-through */
+  .walk{margin-top:20px}
+  .walk-h{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:1px;margin:0 0 5px;color:var(--green-dark)}
+  .walk-lead{font-size:13px;color:var(--muted);margin-bottom:20px}
+  .wstep{position:relative;padding:0 0 22px 44px}
+  .wstep:last-child{padding-bottom:0}
+  .wstep::before{content:"";position:absolute;left:14px;top:30px;bottom:-2px;width:1px;background:linear-gradient(var(--line),var(--line-soft))}
+  .wstep:last-child::before{display:none}
+  .wstep .n{position:absolute;left:0;top:2px;width:29px;height:29px;border-radius:50%;background:var(--green-soft);color:var(--green);font-family:var(--serif);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;border:1px solid #d4e4d9}
+  .wstep.hi .n{background:var(--gold-soft);color:var(--gold);border-color:#ecdcb8}
+  .wstep .dir{display:inline-block;font-size:11.5px;color:var(--green);background:var(--green-soft);padding:2px 10px;border-radius:12px;margin-bottom:6px;letter-spacing:.3px}
+  .wstep.hi .dir{color:var(--gold);background:var(--gold-soft)}
+  .wstep .h{font-family:var(--serif);font-size:16.5px;font-weight:600;letter-spacing:.6px;line-height:1.5}
+  .wstep .p{color:var(--muted);font-size:13.5px;margin-top:5px}
+  .wstep .p b{color:var(--ink)}
+  .wstep .when{display:inline-block;font-size:11.5px;color:var(--faint);margin-top:6px;font-variant-numeric:tabular-nums;letter-spacing:.5px}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;background:rgba(16,24,26,.92);display:none;align-items:center;justify-content:center;z-index:99;padding:24px}
+  .lb.open{display:flex}
+  .lb img{max-width:100%;max-height:90vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  .lb .close{position:absolute;top:20px;right:26px;color:#fff;font-size:30px;cursor:pointer;line-height:1}
+  .lb .nav{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:34px;cursor:pointer;padding:10px 16px;user-select:none}
+  .lb .prev{left:12px}.lb .next{right:12px}
+  .lb .cnt{position:absolute;bottom:22px;color:#d8deda;font-size:13px}
+
+  table{border-collapse:collapse;width:100%;font-size:14px;margin-top:6px}
+  th,td{border-bottom:1px solid var(--line);padding:12px 8px;text-align:left;vertical-align:top}
+  th{color:var(--green);font-weight:700;font-size:12.5px;border-bottom:1px solid #d9d2c4;letter-spacing:.8px;background:#fbfaf6}
+  tr:last-child td{border-bottom:none}
+  .time-cell{white-space:nowrap;font-weight:700;color:var(--gold);font-variant-numeric:tabular-nums}
+
+  .check label{display:flex;align-items:flex-start;gap:11px;padding:10px 0;border-bottom:1px dashed var(--line);cursor:pointer;font-size:14px;transition:.2s}
+  .check label:last-child{border-bottom:none}
+  .check input{margin-top:5px;accent-color:var(--green);width:16px;height:16px;flex-shrink:0;cursor:pointer}
+  .check input:checked + span{color:var(--faint);text-decoration:line-through}
+
+  .soft{background:var(--green-soft);border-left:3px solid var(--green);border-radius:0 10px 10px 0;padding:13px 17px;font-size:13.5px;color:#2e5a48;margin-top:16px}
+  .soft b{color:var(--green-dark)}
+
+  /* ending banner */
+  .ending{margin-top:52px;position:relative;height:260px;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(24,38,42,.16)}
+  .ending img{width:100%;height:100%;object-fit:cover;display:block}
+  .ending::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,30,34,.55),rgba(18,30,34,.05) 60%)}
+  .ending-in{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;padding:0 46px;color:#fff}
+  .ending-in .q{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:2px;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+  .ending-in .s{margin-top:10px;font-size:13px;color:rgba(255,255,255,.85);letter-spacing:1px}
+
+  .foot{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);color:var(--faint);font-size:12px;line-height:1.9;text-align:center}
+
+  /* fade-in */
+  .reveal{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:600px){
+    .nav-in{padding:0 18px;gap:14px}
+    .cover{height:370px}.cover-frame{inset:10px}.cover-in{padding:0 26px 40px}.cover-in h1{font-size:30px;letter-spacing:2px}.cover-in .sub{font-size:13.5px}
+    .wrap{padding:0 18px}
+    .facts{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:-24px}
+    .fact .v{font-size:17px}
+    .moments{grid-template-columns:repeat(2,1fr)}
+    .card{padding:18px 20px}.sec-h h2{font-size:20px}
+    .tl .name,.wstep .h{font-size:15.5px}
+    .ending{height:210px}.ending-in{padding:0 24px}.ending-in .q{font-size:20px}
+  }
+</style>
+</head>
+<body data-page-node-id="VmoIMiMauM4IQNMkDqeeAH">
+
+  <nav class="nav" data-page-node-id="Ypk056b90qgETCokm5JvP8">
+    <div class="nav-in" data-page-node-id="ojlT2Nolsyzrtw5Et5xw6W">
+      <span class="brand" data-page-node-id="MKwJkTFdKHFJMmtEDYulFk">方特跨年夜</span>
+      <div class="links" data-page-node-id="OOkthi3OmwdiJZxxVWVApB">
+        <a href="#s1" data-page-node-id="6q1JtGwiL2GfiGBHAVJcuA">出发前</a>
+        <a href="#s2" data-page-node-id="UIpmY0dLRck6G0udGEZ4Wb">园内路线</a>
+        <a href="#s3" data-page-node-id="5gnJZUXDGkCi9KSr8QE9yV">时间安排</a>
+        <a href="#s4" data-page-node-id="M5WgoDagDTNZSrRYC5iAXf">项目</a>
+        <a href="#s5" data-page-node-id="RkOrulJAj5ZVxtqgRBEYEG">演出</a>
+        <a href="#s6" data-page-node-id="NmhgGwVMgIknMcYC27dCOV">穿衣</a>
+        <a href="#s7" data-page-node-id="8L2vsIe87DEmYI72KfbEWf">提醒</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="cover" data-page-node-id="fprqvfArV7oyHWA4mlo0ld">
+    <img src="fangte-maps/cover.jpg" alt="雪夜城堡与烟花" data-page-node-id="3H3sNKgoIRQb35KOTZUaqv">
+    <div class="cover-frame" data-page-node-id="Gzk9AwMcPygG50ErouvJBL"></div>
+    <div class="cover-in" data-page-node-id="AvIoDPTsa1wE9UEPDZ1h4f">
+      <div class="en" data-page-node-id="A0DlKq4ZFPUS6CYlYUqG7Q">New Year's Eve · Shenyang Fantawild</div>
+      <div class="rule" data-page-node-id="CkiK19jKPeBAohR6CcDNDE"></div>
+      <h1 data-page-node-id="Z7Bg5DYATJq9Ev1cPtgC7I">12月31日，跨年夜怎么玩</h1>
+      <p class="sub" data-page-node-id="bXVAE1opz5YPM1b7ja8t2O">方特冬歇后专门重开这一晚，营业到零点。跨年倒数、打铁花、无人机和烟花都在这一夜，重点不是刷项目，是好好看晚上的演出。</p>
+      <div class="date" data-page-node-id="WzY18pE9QkBW51Nv36eHPz">2026 · 12 · 31　周四</div>
+    </div>
+  </div>
+
+  <div class="wrap" data-page-node-id="x7fgfhRdhSGajIimbZhGmt">
+
+  <div class="facts" data-page-node-id="WYnUMHGB9bS2DdXCEGPZ0E">
+    <div class="fact" data-page-node-id="VL3SPFLKiuJlETp050jLHA"><div class="v" data-page-node-id="JroGaBFcQFMPV8XiAe5TgR">12:00–24:00</div><div class="l" data-page-node-id="z6lijs1lym2Hle2YkCOTc8">营业时间</div></div>
+    <div class="fact" data-page-node-id="EGSS8MV8shlJX6XqYbqiG4"><div class="v" data-page-node-id="Y2yEITgsuA7UOzXpKjV5co">99 / 180 元</div><div class="l" data-page-node-id="ylGsnrtsJVQrQpqFUrZgVu">特惠 / 原价</div></div>
+    <div class="fact" data-page-node-id="Dok8mN41nljF0GtFwkk5Em"><div class="v" data-page-node-id="nc9KbTCy2y1lCdBbTOZQF4">-8 ~ -19℃</div><div class="l" data-page-node-id="AZ4uqJEzOBMI1LvM6dPp4H">气温</div></div>
+    <div class="fact" data-page-node-id="5JOpW1xVhK1fyIokgw8dyH"><div class="v" data-page-node-id="AQlxjdsEyUAafgr2KXXUSv">16:25</div><div class="l" data-page-node-id="58CQHlwCEWHwkKH5l1hHsl">日落</div></div>
+  </div>
+
+  <div class="moments" data-page-node-id="5dXJVi2LNkLzxEnC1eyh8A">
+    <div class="moment" data-page-node-id="1hSueMtnEuB8eVQ7ba61z9"><div class="m-t" data-page-node-id="zqosh9CJRBXFx4s0uQsT4Z">12:00</div><div class="m-n" data-page-node-id="Et5V72CsxpbLkpz3O4D1OV">开园</div><div class="m-d" data-page-node-id="y7VXkDukTE9GdH7sVTNaKG">白天刷室内</div></div>
+    <div class="moment" data-page-node-id="jP2GmrztSCFdZqt60RwQx8"><div class="m-t" data-page-node-id="xoEQrqojeZFLg1mWpRlWuL">19:00</div><div class="m-n" data-page-node-id="ivQ1MlWyDnm2skHncQBqzr">打铁花</div><div class="m-d" data-page-node-id="rvEUCu5DCTvJTOROSvTUV5">河谷广场</div></div>
+    <div class="moment" data-page-node-id="Bjm69fZP2uD5Q0Polq8g19"><div class="m-t" data-page-node-id="buVIjuBnZC2PYASvmbZdBf">23:40</div><div class="m-n" data-page-node-id="QzDJ5abdijHlzkATcBTBAV">无人机</div><div class="m-d" data-page-node-id="amxIGl64G4X2F8i6lRfN5G">主舞台倒数</div></div>
+    <div class="moment" data-page-node-id="N3KEqbElIXFj9FV6UeWKOJ"><div class="m-t" data-page-node-id="aHhi6qdnxw76pdJwFnSWvi">00:00</div><div class="m-n" data-page-node-id="yI8MQRFGDHueDQF9bNvaaL">烟花</div><div class="m-d" data-page-node-id="p5Wqy53SC2YeG0v1NqZ6hT">城堡广场</div></div>
+  </div>
+
+  <div class="sec reveal" id="s1" data-page-node-id="J1gq0GDqcMG8Vq0Q4iA4H5">
+    <div class="sec-h" data-page-node-id="msKWzMgyHspDt1VW605PRE"><span class="idx" data-page-node-id="Zzb7mu4LMVKHjEk4mF3lUY">壹</span><h2 data-page-node-id="jOQTOaJrBDH3ryjo97yAv4">出发前先确认</h2><span class="line" data-page-node-id="zCAGqsAuTAdO9mongKUx8E"></span></div>
+    <div class="card" data-page-node-id="YBcIaKYjlVkBaJtwPxhVSy">
+      <ol class="tips" data-page-node-id="6iXbMJkgZ0LR7gNcOFjLBF">
+        <li data-page-node-id="v8nuUxm8oN7W8aNn00p1sv"><b data-page-node-id="Ix5QEMadI2Q66CPW1vTVFe">今天买好票并预约。</b>99 元特惠票限量 3 万张，12 月 21 日开售，现在可能已售罄；原价 180 元，含热饮的 108.9 元。在「方特旅游」APP 或小程序购买，按页面要求提前预约。</li>
+        <li data-page-node-id="nRU5uA6DqcX24I7L5L3goL"><b data-page-node-id="JLZ2E1IFG4h4S02fELeemu">按低温准备衣物。</b>明天多云转晴，西北风 4–5 级，体感约 -15℃，傍晚天黑后更冷。要在户外待到零点，保暖是最重要的准备。</li>
+        <li data-page-node-id="tY2Ob41yb8bI3BiJDCYpV6"><b data-page-node-id="9MM1tC3qqRZVJdDcCcFCpD">当天再核对一次演出安排。</b>大风或极低温可能让部分室外设备停运，甚至影响烟花。出门前用「方特旅游」APP 看当天的开放和演出时间，以现场公示为准。</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="sec reveal" id="s2" data-page-node-id="G7LvG8hK5wbDGaZM7HUgMx">
+    <div class="sec-h" data-page-node-id="YQ60PD8JyHlJi31YlcDPt4"><span class="idx" data-page-node-id="mOAuKhM2RzExZ07sI0Mp85">贰</span><h2 data-page-node-id="H7wYPemLX7qydJAusAQ9F2">园内路线</h2><span class="line" data-page-node-id="JdXWd7al4jLhL46YHaR36g"></span></div>
+    <p class="muted" data-page-node-id="j1wYCxBv0BheJChzWoVy93">路线直接标在「方特旅游」APP 的官方园区地图上：白天先刷室内项目，傍晚回城堡拍照，晚上再看演出。点图片可放大，下面还能切换到各区域的放大原图。</p>
+    <div class="map-frame" data-page-node-id="XzJeio2fUA0B0MzHzwTceU">
+      <div class="map-title" data-page-node-id="bMxV1PqFPltI0ciB8WdCJx">官方园区地图 · 已标注游览路线</div>
+      <div class="tabs" id="tabs" data-page-node-id="drWkXPpNKwOISQEzcPbLpD"></div>
+      <div class="viewer" id="viewer" data-page-node-id="jPeDaIcd7fJKGmPhaQx8q0">
+        <img id="big" src="fangte-maps/1-route.jpg" alt="沈阳方特园内路线图" data-page-node-id="Kp0gEuqkE104YHwTE5F4cl">
+        <div class="cap" id="cap" data-page-node-id="bI9wjDzB13LoPHhLCmveLZ"></div>
+      </div>
+      <div class="thumbs" id="thumbs" data-page-node-id="5YsGmOIFKmp98q9Qw9NoIx"></div>
+    </div>
+
+    <div class="legend" data-page-node-id="f3PMfDEh7vEm4Ufbv9Cqqf">
+      <span data-page-node-id="9ccX1e8OXqPgNHGg3Q1vO4"><span class="bullet" style="background:var(--gold)" data-page-node-id="SOdm5tLBUbZRBMdGDg49tn">1</span>入园口</span>
+      <span data-page-node-id="ul5kfrV5GIRj5EcSk2fC7j"><span class="bullet" style="background:var(--gold)" data-page-node-id="1IJWdo0KIaAG4bKXC6nPDF">2</span>恐龙危机（室内，先刷）</span>
+      <span data-page-node-id="8wLSdzC7QWrEs86VRXbXMI"><span class="bullet" style="background:var(--gold)" data-page-node-id="njqtWYhuodTzWPvUfmCB9c">3</span>飞越极限（室内，最热门）</span>
+      <span data-page-node-id="NFXWBPYAANKa2WJRfbhn2j"><span class="bullet" style="background:var(--gold)" data-page-node-id="DyDsGMBRQwZxJKJFeLJ4BV">4</span>城堡广场（傍晚拍照 / 00:00 烟花）</span>
+      <span data-page-node-id="e67a2l35Kf3n2YshWx2FLv"><span class="bullet green" data-page-node-id="M2V6bqOKp9LGOeGUQodJfo"></span>生命之光、聊斋、海螺湾等其他室内项目，按排队情况顺路补玩</span>
+    </div>
+    <p class="muted" style="margin-top:12px" data-page-node-id="SiQOEZgRO6TqMOLkRU0UW4">金色虚线是建议的游览顺序。19:00 打铁花在河谷广场、23:40 无人机在主舞台，这两处是跨年临时场地，日常地图上未标，具体位置看当天现场导览牌。</p>
+
+    <div class="card walk" data-page-node-id="0v7mZOe9kljz8G6S1r3n0Y">
+      <h3 class="walk-h" data-page-node-id="5lsofkPoK3y31BwHJw9Ban">从进门到零点，一步步怎么走</h3>
+      <p class="walk-lead" data-page-node-id="kaU6c04DczyVcxKv5vK3Zs">按地图上的金色编号串起来，每一步都写明往哪个方向、走多久、做什么，照着走就行。</p>
+
+      <div class="wstep" data-page-node-id="vvT8fZ4rZj3q64QkI9BO3C">
+        <span class="n" data-page-node-id="JZnh5owytU9c8cX2LtJeRe">1</span>
+        <span class="dir" data-page-node-id="LXjRLEAToA2kktmRxs6L4R">入园口 · 西侧停车场旁</span>
+        <div class="h" data-page-node-id="OxbsmYxHDQdwanjJURN3gm">进门，先定好三场演出</div>
+        <div class="p" data-page-node-id="UtAttHv3rA41rm7Upr8gAD">从西侧入园口验票进来（人多，预留半小时以上）。进门第一件事是打开「方特旅游」APP 看当天演出时刻，把 <b data-page-node-id="UxB2Sc7HFwLHVrDtIzPWiW">19:00 打铁花、23:40 无人机、00:00 烟花</b> 记下来。右侧就是熊出没餐厅一带，先就近吃顿热午饭暖身，不用急着排项目。</div>
+        <div class="when" data-page-node-id="6TlwZqyhbt5TcHuh5h2geY">11:20–13:00</div>
+      </div>
+
+      <div class="wstep" data-page-node-id="zSchZi1KWk50xsvbknst96">
+        <span class="n" data-page-node-id="5qkBaGFo4prwZqP485OWs2">2</span>
+        <span class="dir" data-page-node-id="gMCPICLHjkfZNMV1tpOxrd">往北进园 · 西北区白色大建筑</span>
+        <div class="h" data-page-node-id="efCcjrycUgaDxoO8tGc01Z">恐龙危机（地图 ②，室内）</div>
+        <div class="p" data-page-node-id="LJG1V6dBTJlAomQoQbpUkG">沿主路往园区里走，到西北那栋白色大建筑，先刷 <b data-page-node-id="TZuwN5KKXrDxffgMzNETHS">恐龙危机</b>：4D 恐龙灾难体验，室内暖和，馆旁有免费的红糖姜茶取暖站，正好把身上暖透。这是第一站，排队相对短。</div>
+        <div class="when" data-page-node-id="Qz1vEpUtRcFuyLKIC3l9Zi">约 13:00–13:45</div>
+      </div>
+
+      <div class="wstep" data-page-node-id="m2BjPhS6QHFTEAtuUkPcF6">
+        <span class="n" data-page-node-id="tHABhRzXBdq23tLhrMPNLz">3</span>
+        <span class="dir" data-page-node-id="sF673ZOMlhYQimrrocDiq9">往南沿主路 · 西南区阶梯状建筑</span>
+        <div class="h" data-page-node-id="TaKTaJkt1ZyH4KV2AAMqrh">飞越极限（地图 ③，室内）</div>
+        <div class="p" data-page-node-id="ZEua71i48sSuSFf5kKH7S4">从恐龙危机出来往南走，到西南侧那栋带蓝色圆顶的阶梯建筑，玩 <b data-page-node-id="GquPqEQUL5HshcATR8XCwR">飞越极限</b>：8K 球幕悬空飞行，是冬天最热门的项目，排队常 30 分钟以上。途中的太空飞梭是室外高塔，气温允许再顺路看一眼。</div>
+        <div class="when" data-page-node-id="4bjLRhfl89fWCHViLyjTal">约 13:45–14:40</div>
+      </div>
+
+      <div class="wstep" data-page-node-id="TsDGALkTNhiGRKeuChHVDD">
+        <span class="n" data-page-node-id="4y2vGBotgwAnHFOOkSK5BA">4</span>
+        <span class="dir" data-page-node-id="YJyxviFgyEjynzAXoCG19k">往东靠湖 · 中部与东北区</span>
+        <div class="h" data-page-node-id="CoQbKUE0hjXgYwm1MRRhEo">海螺湾，再顺路补室内项目（绿色点）</div>
+        <div class="p" data-page-node-id="ulN7uJkf1HEcNDqJN76lnO">往东走到湖边的 <b data-page-node-id="DfCBFso2eqoHZf6fhnsho5">海螺湾</b>（室内 4D，绿点）。还有余力就继续往东北补 <b data-page-node-id="erwYEaGcQAvJwBqvsZydlf">生命之光</b>、往东补 <b data-page-node-id="3y0VNU7jPQqCRrhXafj3OA">聊斋</b>（都是室内），按现场排队长短挑一到两个即可。这几个加起来凑够 4–5 个室内项目，白天就差不多了。</div>
+        <div class="when" data-page-node-id="PEH9BlwLNQFkarGaQG9DwZ">约 14:40–16:20</div>
+      </div>
+
+      <div class="wstep" data-page-node-id="TXSqT68ocENaHQnPmHFotV">
+        <span class="n" data-page-node-id="rzc2ero09We35g36I0WHcj">5</span>
+        <span class="dir" data-page-node-id="jI0G7NKqVFjDyy62m1WdEq">往北回园区中部 · 蓝白色城堡</span>
+        <div class="h" data-page-node-id="knvCOXAgSBiRsKd9skWBf1">方特卡通城堡广场（地图 ④），拍照看花车</div>
+        <div class="p" data-page-node-id="2kP5q85Ue1kedWsNqNrUUL">16:25 日落前回到中部的 <b data-page-node-id="dkeIbf50ckH7CmdBm4FLlw">方特卡通城堡</b> 一带。日落后二十来分钟光线最柔和，城堡、旋转木马、熊大熊二雕塑都适合拍照；冰雪花车巡游通常这时沿主游线经过，遇到就顺路看。城堡前的广场也是 00:00 烟花观赏区，先认准位置。</div>
+        <div class="when" data-page-node-id="pfV3Wm0UGWZvffOomhkvlH">16:20–17:30</div>
+      </div>
+
+      <div class="wstep" data-page-node-id="6YyTUqQLWGMq6AGV5e8NM6">
+        <span class="n" data-page-node-id="v5lQ2LjQcOVFSNeBZNx9to">6</span>
+        <span class="dir" data-page-node-id="lyCoguSF2I4XgeH9t9afPm">就近餐厅</span>
+        <div class="h" data-page-node-id="TKotF7BGyUNYHbYJK0NgZV">吃晚饭，补满暖贴和电量</div>
+        <div class="p" data-page-node-id="qOxFozHv17Ha5nOJ1UrILz">天黑后温度掉得快，进室内吃顿热饭、喝点热饮，换上暖足贴和暖手宝，给手机充满电，再出门等第一场演出。</div>
+        <div class="when" data-page-node-id="v6jjEesNADQvnVrieehH8h">17:30–18:20</div>
+      </div>
+
+      <div class="wstep hi" data-page-node-id="1ZB2vXzLHRgloW1NN2PxWj">
+        <span class="n" data-page-node-id="gBdd76XCMqL2H0qrB2WGDg">7</span>
+        <span class="dir" data-page-node-id="2nNT7LkJIDOR8JcPfEHOrb">往西南湖区 · 神秘河谷一带</span>
+        <div class="h" data-page-node-id="m7lVvBRbTg1cqpEUb4KQU7">河谷广场 · 非遗打铁花</div>
+        <div class="p" data-page-node-id="bDx8pBungLZMeiTRKbPSmU">18:20 前动身往西南的大湖方向走，到 <b data-page-node-id="mZg5OLC0e2Zq8D1tieikPj">河谷广场</b> 占位（跨年临时场地，跟着现场指示牌走）。<b data-page-node-id="zij2E8Okf69x9baS3o13SL">19:00</b> 看「铁火星河」打铁花，火壶、火流星同台。站中后排略高的位置，视野完整，也避开火星。</div>
+        <div class="when" data-page-node-id="KHKu0No1IZzzjwG0FV0Gpo">18:20–19:30</div>
+      </div>
+
+      <div class="wstep" data-page-node-id="y1ugcJT883Ykup6VBoT9sj">
+        <span class="n" data-page-node-id="ZZRv5Dand6L1Do6GZcoHt1">8</span>
+        <span class="dir" data-page-node-id="vg2zxyJRE6FiwuiUxMqQCq">沿湖往东 · 回主舞台方向</span>
+        <div class="h" data-page-node-id="TbjFCkPrb5JG5YWIsjngxS">逛花灯，补玩项目，慢慢往主舞台靠</div>
+        <div class="p" data-page-node-id="JpuwM3LiQPRbNH8CRr4yqM">打铁花后沿湖逛主题花灯，没排上的室内项目这时可以补，买点热饮小吃。这段不用赶，边走边往主舞台方向移动；22:00 前后开始往城堡广场一带聚，方便占位。</div>
+        <div class="when" data-page-node-id="g3XbjurSbcRK1ZwiAKCxWv">19:30–22:40</div>
+      </div>
+
+      <div class="wstep hi" data-page-node-id="5N8FOzvQrgIHvCJ6EvKO9H">
+        <span class="n" data-page-node-id="bziKsXSTejV2STXNmcgl13">9</span>
+        <span class="dir" data-page-node-id="dtHVldtDonDJCVBWlF6JPh">主舞台</span>
+        <div class="h" data-page-node-id="0x3xEqbu85mIyItO4qQHJH">千架无人机大秀 · 万人倒数</div>
+        <div class="p" data-page-node-id="KEDPB4eC5wlGPClvBbfG9d">23:00 前在主舞台前找好位置。<b data-page-node-id="K3IBIKSJQve36JvrnBvJF9">23:40 左右</b> 无人机点亮天幕，跟着全场一起倒数跨年。手机提前留出内存和电量。</div>
+        <div class="when" data-page-node-id="q4m7E9MdUQxk9oj9ix6elN">22:40–00:00</div>
+      </div>
+
+      <div class="wstep hi" data-page-node-id="foHsPP3H831uEcHdBmKBNq">
+        <span class="n" data-page-node-id="46fWM0tYrxLyxBV9b6gcD4">10</span>
+        <span class="dir" data-page-node-id="Nhhoj07v4sgYxomsw0MlAL">回到城堡广场（地图 ④）</span>
+        <div class="h" data-page-node-id="Z3tOJL2hcaoSufmLv1NHPM">零点跨年烟花</div>
+        <div class="p" data-page-node-id="EgANgICtf2mvQuZGAfa9mG"><b data-page-node-id="njuswMIa9efO0aSTg8yu6R">00:00</b> 在城堡广场看年度烟花盛典，七彩祥云、蓝色、鎏金烟花漫天盛放。散场后随人流往外走即可。</div>
+        <div class="when" data-page-node-id="fLFe31Mfudfvr2QYJ3BIMZ">00:00 起</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lb" id="lb" data-page-node-id="deSC3cVChzkEpKFI1T9kQF">
+    <span class="close" id="lbClose" data-page-node-id="7dfqmMCx87vcFDpA495YNc">&times;</span>
+    <span class="nav prev" id="lbPrev" data-page-node-id="nDxuskBHsOdpfMIapCTskz">&#8249;</span>
+    <img id="lbImg" src="" alt="园区地图大图" data-page-node-id="P6aAY0ciNUZto5yeShd2VO">
+    <span class="nav next" id="lbNext" data-page-node-id="UpxshhQG1JJ63bzKQ17BkC">&#8250;</span>
+    <span class="cnt" id="lbCnt" data-page-node-id="MCGbZ5rQG2qh8DbUvtGKQT"></span>
+  </div>
+
+  <div class="sec reveal" id="s3" data-page-node-id="PZ42vJpuDCmm0Mvh7V7uU9">
+    <div class="sec-h" data-page-node-id="1NFd1wuyWVWwebR1b4iM2g"><span class="idx" data-page-node-id="n0TzZBPrZfxCdFBD5yKwcG">叁</span><h2 data-page-node-id="1WICQQuGhWfoFG05yEc795">一天的时间安排</h2><span class="line" data-page-node-id="NEN0l387k7pHPyvyFti5vY"></span></div>
+    <p class="muted" data-page-node-id="PHgHRtD1YJG8P6mcjlr5VV">从 12:00 开园到 00:00 烟花共 12 小时。除去吃饭、取暖、拍照和演出占位，真正能玩项目的时间约 3.5–4 小时，安排 4–5 个室内项目比较从容，也能留出足够时间看晚上的演出。</p>
+    <div class="card" data-page-node-id="ns5SulRo7VYUZuMDoBMpGB">
+      <ul class="tl" data-page-node-id="B4HFgnapgfztrRyDDMVVnD">
+        <li data-page-node-id="jwWoh7T4G7rqyqoCE2s9N9"><span class="t" data-page-node-id="TA3eKiBCWe9dqbEB6m2NqK">11:20–12:00</span><span class="name" data-page-node-id="DBrwcocya5qL6spPkAiZLt">验票入园</span><div class="d" data-page-node-id="egJfWBsMNCVEES7Q9j4UoJ">跨年夜人多，预留半小时以上。进门先看「方特旅游」APP 的当天演出时刻，记下 19:00 打铁花、23:40 无人机、00:00 烟花。</div></li>
+        <li data-page-node-id="kuq8nzym6zlg1FCjfCxnix"><span class="t" data-page-node-id="WgRs6CTJzF9XxunO9RzsG7">12:00–13:00</span><span class="name" data-page-node-id="TxCC9oQAIZTAnpPnZ5qT5u">午餐、暖身</span><div class="d" data-page-node-id="Bs2DMXyQlWQD7dwC4eDN2x">一天里最暖和的一段，先吃顿热的，顺手在城堡和花灯前拍几张，不必急着排项目。</div></li>
+        <li data-page-node-id="K9iKLKtZlI7iMF0rwhrPFH"><span class="t" data-page-node-id="pwpqjHMT6AdsuAgNNp3H6M">13:00–16:20</span><span class="name" data-page-node-id="q3u04mDs6quLOwrLByM7vC">室内项目</span><div class="d" data-page-node-id="olwKT1i4ngsutAX8XNXCWF">按每个排队加体验约 35–45 分钟，安排 4–5 个：恐龙危机 → 飞越极限 → 生命之光 → 聊斋 → 海螺湾或熊出没剧场。飞越极限冬天最热门，也可先去。</div></li>
+        <li data-page-node-id="CmAzzLitnF4ajUzV2IUw4L"><span class="t" data-page-node-id="CA7RnnKe6A9ueISuQrjeXF">16:20–17:30</span><span class="name" data-page-node-id="CU23fAwU25ctsXm7rGVAXg">日落、拍照、花车</span><div class="d" data-page-node-id="YqYP2Ntoe3y2FwHKoanFlO">16:25 日落，之后二十来分钟光线柔和，城堡、旋转木马一带适合拍照；冰雪花车巡游通常这时经过，遇到就顺路看一看。</div></li>
+        <li data-page-node-id="FFHs1XydVHXiVtcjFx0vep"><span class="t" data-page-node-id="uvueEYmDBbGtt0p0AzBpHa">17:30–18:20</span><span class="name" data-page-node-id="pJmNU1Cnz2etHZffeFN4SB">晚餐与补给</span><div class="d" data-page-node-id="x0fte38TQ4FTNAVAcT1eLa">吃顿热饭、喝点热饮，换上暖贴、给手机充好电，再出门等第一场演出。</div></li>
+        <li class="hi" data-page-node-id="KsgPtgCu0I852tM0XpBCOH"><span class="t" data-page-node-id="keYOFUWbPd8BUSsNHxnOn1">18:20–19:30</span><span class="name" data-page-node-id="Dt5rl3dFQdPQidL87OqZCX">非遗打铁花 · 19:00</span><div class="d" data-page-node-id="KsU6zGCkg5iPgiNOUXBbJb">河谷广场看「铁火星河」，火壶、火流星同台。提前 30–40 分钟到场，站中后排略高的位置，视野更完整，也能避开飞溅的火星。</div></li>
+        <li data-page-node-id="ok1JgiIv9gPnef16bHtGl9"><span class="t" data-page-node-id="9yBskhdcfNQqoK7xu08Gjz">19:30–22:40</span><span class="name" data-page-node-id="mkOYQchj9im4TM1EFL65GN">花灯夜游与机动</span><div class="d" data-page-node-id="emNC4YYuYmKplyuQkZx2xX">逛主题花灯，补玩没排上的室内项目，买点热饮小吃，慢慢往主舞台方向移动。22:00 前后往城堡广场靠拢，方便占位。</div></li>
+        <li class="hi" data-page-node-id="K8xFzPePjb2SP11KFYTv21"><span class="t" data-page-node-id="3o8ZME5IkMKUdFoTfXoRCn">22:40–00:00</span><span class="name" data-page-node-id="jL35QVHeZIhTYGe80rr6zG">无人机与零点烟花</span><div class="d" data-page-node-id="sO6dL6NNvD65ySXyWzSlDz">23:40 左右主舞台千架无人机大秀与万人倒数；00:00 城堡广场年度烟花。23:00 前到位置，手机提前留出存储空间、充好电。</div></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec reveal" id="s4" data-page-node-id="kgacYVOGsKv0emkG8vb0C3">
+    <div class="sec-h" data-page-node-id="wi1yZtenXIxCtiwWJYohe2"><span class="idx" data-page-node-id="PXSc9riATTH2WgJ23u0xMR">肆</span><h2 data-page-node-id="Vqfhev6VZE3MwVpJwUUZna">项目怎么挑</h2><span class="line" data-page-node-id="mk4IFv3DQWbgDiCPwUBNBT"></span></div>
+    <div class="card" data-page-node-id="9D2aptBqT3pbcYRL3oHGIY">
+      <p data-page-node-id="2BwP6Mhk7ILWvCvCOVMNGs"><b data-page-node-id="nXEKakxhEMmrXTCUONpFZc">室内项目（白天优先）</b></p>
+      <p class="muted" data-page-node-id="vyfArFgZACULNAFRRDzSji">飞越极限（8K 球幕，排队常 30 分钟以上，最值得）、恐龙危机（4D，馆旁有免费红糖姜茶取暖站）、生命之光（4D 科普，整点场次）、聊斋（全息神话秀）、海螺湾、熊出没剧场 / 脱口秀、疯狂成语。这些在室内，低温时也舒服，是这一天的主力。</p>
+      <p style="margin-top:16px" data-page-node-id="rsLxadDt2W0ronAcBz1bkk"><b data-page-node-id="5F8iOrnZCLCJLiHfF1dq3S">室外项目（视气温开放）</b></p>
+      <p class="muted" data-page-node-id="LCg59d57m7FFLMmeq7q1XE">火流星悬挂过山车一般 -10℃ 以上才稳定运行，明天白天最高 -8℃ 可以留意现场是否开放；此外还有矿山飞车 / 维苏威火山、大摆锤、太空飞梭、飓风飞椅、海盗船、神秘河谷（涉水，冬季多半停运）、旋转木马等。气温低，室外设备可能临时停运，行程以室内和演出为主会更稳妥。</p>
+      <p style="margin-top:16px" data-page-node-id="DShd57Lvr4b0zGEMi2F2s1"><b data-page-node-id="nYWWOwUB1F5mEGpGURyJJc">需单独购票的项目</b></p>
+      <p class="muted" data-page-node-id="8dscU9jmLByB3Z8xS6zjW5">西部惊魂、跑马场（约 30 元）、赛车世界、冰雪世界等需二次购票，热门项目另有 VIP 快速通道约 80 元。时间有限且以演出为主，这些可以不考虑。</p>
+    </div>
+  </div>
+
+  <div class="sec reveal" id="s5" data-page-node-id="atZEFQyS3WE7B3Kc3kU0Cy">
+    <div class="sec-h" data-page-node-id="cXQWOAM9rBcbKlTNuuA1tK"><span class="idx" data-page-node-id="NlFOMiQG6LbKQHTyHfFLZA">伍</span><h2 data-page-node-id="d3jORbRZSpKux79FNU3dFg">晚上的演出</h2><span class="line" data-page-node-id="lUpar2agnQCllQN0nC6Caf"></span></div>
+    <div class="card" data-page-node-id="jTCLtPu2GGHd3hfn9nKpRs">
+      <table data-page-node-id="U8VBEVo8R0U7ygCiIxEkJc">
+        <tr data-page-node-id="9QpHPVhr7YYx2hlIYFxuJm"><th data-page-node-id="e2HhvNQlOgsd6d1dKncfY5">时间</th><th data-page-node-id="1xd3Lihj7WUB109axT0UxS">内容</th><th data-page-node-id="0q97NICEjGtYerqEy3DFY0">地点</th></tr>
+        <tr data-page-node-id="vDDzmKgkDjj9U6dULvRfuk"><td class="time-cell" data-page-node-id="3hBzjZzhPLwB2Dzr9bp9mc">傍晚起</td><td data-page-node-id="EeM76u1h2N3zdkTKjvCyyq">冰雪花车巡游、十余组主题花灯点亮</td><td data-page-node-id="HlcTAskoARZJGriFwobW65">园内主游线、全园</td></tr>
+        <tr data-page-node-id="d2g693AgOfeSWuM1aHYT14"><td class="time-cell" data-page-node-id="zkkJ7ocDirAYfbNQ3vzLwD">19:00</td><td data-page-node-id="wKsAcfqi1FUeNRs0kK7CZl">非遗打铁花「铁火星河」，火壶、火流星同台</td><td data-page-node-id="OWQrTEXzeEq7qhufpUcKEA">河谷广场</td></tr>
+        <tr data-page-node-id="I8waDEdLu3O63z2foXM39m"><td class="time-cell" data-page-node-id="rQt9rQZc5sU1GOniAeKeUo">23:40 左右</td><td data-page-node-id="Cqo6ookqU140S3LAHnIZAo">千架无人机大秀、万人倒数</td><td data-page-node-id="6bFUVzuo6I1LMPfvebJvr7">主舞台</td></tr>
+        <tr data-page-node-id="p421UEDZ4buQd8ImAursGa"><td class="time-cell" data-page-node-id="zcWFhSCaDXcLEC0VQspXNH">00:00</td><td data-page-node-id="zGpS7wxeO23b5pqAA9wzGH">年度跨年烟花盛典</td><td data-page-node-id="XmYlvTX351DRHWMSnz5CBR">城堡广场</td></tr>
+      </table>
+      <div class="soft" data-page-node-id="BwgLPYEj9G5kJ7COSDuqZQ">室内项目平时也能玩，而打铁花、无人机和零点烟花只在跨年档期有。建议把这几场放在最前面考虑，提前一点到场，看得更从容。</div>
+    </div>
+  </div>
+
+  <div class="sec reveal" data-page-node-id="A7TIbvxtitKCA5hWo7IFMB">
+    <div class="sec-h" data-page-node-id="Umxw61damrZ4ctAvsXt0qn"><span class="idx" data-page-node-id="F5ifg8AoTOGeDLVvcYWDq5">陆</span><h2 data-page-node-id="GFNXUbAXcAghgohUanfWfg">吃饭、取暖、寄存</h2><span class="line" data-page-node-id="we8LDKxtHhjjjUIgoVXjil"></span></div>
+    <div class="card" data-page-node-id="xupx38tmsv9FvwYEzxlT1c">
+      <ul data-page-node-id="u36lBEawZkE5E6IdKWxScm">
+        <li data-page-node-id="3DUUs9j9SDcCFiEys1NlnX">园内餐厅（如熊出没餐厅）有热饭热菜，人均 40–60 元；午餐 12:00、晚餐 17:30 错峰吃，排队会短一些。</li>
+        <li data-page-node-id="8JE1yDN1BgQmoVNa4i5lq5">恐龙危机馆旁有免费红糖姜茶取暖站（冬季开放，以现场为准）；室内剧场也暖和，冷的时候可以进去缓一缓。</li>
+        <li data-page-node-id="vX6eunfPNuNmLJ9Nm3XSkm">行李寄存按柜子大小 15 / 20 / 30 元，厚外套和背包可以寄存，玩项目时轻装更方便。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec reveal" id="s6" data-page-node-id="WAep0NpGLCAHGGe5dCaYW5">
+    <div class="sec-h" data-page-node-id="lCrPkdmBSRSkvD8bbUFAvK"><span class="idx" data-page-node-id="Q3N86BW2p6xRT8HTDgUbTX">柒</span><h2 data-page-node-id="IHkXFfF5GWegPyHD1u5Mwv">穿衣清单</h2><span class="line" data-page-node-id="pFaZFTxzJkB5KbKWHmR5FO"></span></div>
+    <div class="card check" data-page-node-id="ATQAxZ5hCQHZVghCFLQN7q">
+      <label data-page-node-id="BhkvBCiCBC0otvI2HUajum"><input type="checkbox" data-page-node-id="FPFVMFNZwSsVWhBtznTx6D"><span data-page-node-id="UYXcZjIULZ6mFCu6byisUT">内层速干保暖内衣，中层抓绒或薄羽绒，外层加厚防风长羽绒服</span></label>
+      <label data-page-node-id="rUsGGWVrP2aMdkDr97GTs0"><input type="checkbox" data-page-node-id="ymloWM8tzuo6eYpTisOFMs"><span data-page-node-id="67vUu5jqz49rqq4viO6Cxd">加绒棉裤；别只穿一条牛仔裤</span></label>
+      <label data-page-node-id="KN06nBUQtmn4hAnVHJvgLZ"><input type="checkbox" data-page-node-id="FNz7J6K88i42nAUyvvOzWf"><span data-page-node-id="y14232eziDW7jBmV1FtsPk">防滑厚底雪地靴、厚羊毛袜，脚底贴暖足贴</span></label>
+      <label data-page-node-id="3k2gYGXI3788HsNukfHKnF"><input type="checkbox" data-page-node-id="M7PQVbGyNNG8HnTcJIuZXb"><span data-page-node-id="WsEOuOzJ3EHHCpFnn8HztZ">加绒护耳帽、围巾、可触屏手套</span></label>
+      <label data-page-node-id="9et5Vf76GzXsbdyUmc69eE"><input type="checkbox" data-page-node-id="VfpYqmGSLRkPp5yUo2S3jQ"><span data-page-node-id="KndRDiZAdxKqEe3rEbm02U">充电宝和手机保暖套（低温耗电快，也可能自动关机）</span></label>
+      <label data-page-node-id="FRa9ojQ5UuRFk7B5UWJmtp"><input type="checkbox" data-page-node-id="d5wueALhNWS4LzjOS98C8U"><span data-page-node-id="JsTu4GB6LeQQPKqBihE8NB">保温杯装热水、身份证、数据线、少量现金</span></label>
+      <label data-page-node-id="IdqT4QsXOOTyvAAZU5qNfF"><input type="checkbox" data-page-node-id="ne7M8D2Dm4fZnqZyRiW367"><span data-page-node-id="VikvJQkHMyTuuudcubLNDN">若玩过山车类项目，外套不宜过宽，方便固定；靠暖贴和围巾保暖</span></label>
+    </div>
+  </div>
+
+  <div class="sec reveal" data-page-node-id="hMSXchD8Kd86WX8TLhyF5l">
+    <div class="sec-h" data-page-node-id="ChZNbEvvRQMMewuV0mca8B"><span class="idx" data-page-node-id="WtMGX8cysN8NTcTrFLESVI">捌</span><h2 data-page-node-id="rr2LUey8hPzhdhYYb0zSI4">拍照与花费</h2><span class="line" data-page-node-id="Hri4UKk932V3dlyEnBTJXj"></span></div>
+    <div class="card" data-page-node-id="SIwc7C4pwSl4z6pLDab4dd">
+      <p data-page-node-id="f3q6f0JB06VdTcKdtLcuyz"><b data-page-node-id="Xn93kOJQooAQ58YjhASk5v">拍照</b></p>
+      <ul class="muted" data-page-node-id="s1zIpGSsWUE1A6g8LpvF5B">
+        <li data-page-node-id="Go58Jf5Qo8AncW02NvTI5j">16:25 日落后二十多分钟，城堡配亮灯最容易出片，不必等到全黑。</li>
+        <li data-page-node-id="SRDoXjsHNRsRuX242adzz4">打铁花站中后排略高，用连拍或慢门记录铁花轨迹；穿亮色衣服夜里更清楚。</li>
+        <li data-page-node-id="cXm0eHDYZXxHs8WYb8FcDz">无人机和烟花录像前先留出内存、充满电，手机揣在怀里保暖，拍的时候再拿出来。</li>
+      </ul>
+      <p style="margin-top:18px" data-page-node-id="3nEdd082qm8OFhR38biWZu"><b data-page-node-id="7qdBWOBDbFDeYXpXY9sOrh">人均花费</b></p>
+      <table data-page-node-id="gUU29CVRuumdauQqVsF0rE">
+        <tr data-page-node-id="Va1JktlJC7CRCNRIf2vKnG"><th data-page-node-id="MyouhYryzRfbchDW9gnycp">项目</th><th data-page-node-id="WOu1s9jm9iJisATyYTvTCU">金额</th></tr>
+        <tr data-page-node-id="PLNbAnz6lEhNvlp8ETkTni"><td data-page-node-id="DWLjReZDdzwoX5Nmops4ER">门票</td><td data-page-node-id="KfB7oP0p2RSwRHgL4NMEj0">99 元（特惠）/ 180 元（原价）</td></tr>
+        <tr data-page-node-id="hJHDp5XJf5F0n0eCDhmtPQ"><td data-page-node-id="bWJV9ApGYSCF1AW4XOFdKf">两顿正餐 + 热饮小食</td><td data-page-node-id="xJsNo6mIGekU4YzU4z2DGM">约 100–160 元</td></tr>
+        <tr data-page-node-id="A5EZGUGsSV1tfamcPFMO0I"><td data-page-node-id="qbEDhqtzbL9uOQUNuyB1Mb">暖贴等小物</td><td data-page-node-id="T9TVXAeWdb5jGHVDNZaBgo">约 20–30 元</td></tr>
+        <tr data-page-node-id="P6ep8Pfyu9klgn2eOGsuHs"><td data-page-node-id="7yRrgfNuUmry3mW5y3xLR7"><b data-page-node-id="LAONAbsm8xpJTBQmsDcolq">合计</b></td><td data-page-node-id="E7iPen8SHMIHXB8nSQMeLl"><b data-page-node-id="xWEmzPXbkLAJUQnGP0DxgJ">约 220–370 元</b>（不含单独购票项目）</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sec reveal" id="s7" data-page-node-id="RRSVCgvQ60MtAgc6v7KQiw">
+    <div class="sec-h" data-page-node-id="CAGvlJjHzyNoNyJvFOYBhC"><span class="idx" data-page-node-id="5X1XKcM4sABbbo0N5G0YDA">玖</span><h2 data-page-node-id="B6Q7t0kRSDzQCBRscrZlC8">几点提醒</h2><span class="line" data-page-node-id="Oy6x3Mp81gpPZnv2gSVgJ1"></span></div>
+    <div class="card" data-page-node-id="4GDiMa9gzL7bSUbYGMHrBd">
+      <ul data-page-node-id="jV8ADXaqO1E40HOwkfeXv2">
+        <li data-page-node-id="flubIoZpIGGG9IPCvFEFOC">买票只走「方特旅游」官方渠道或正规平台，确认票在 12 月 31 日当天可用。</li>
+        <li data-page-node-id="gISWwl2uuOBeuJgLcaDThA">打铁花建议提前半小时、无人机和烟花提前一小时到场，跨年夜人多，位置会更从容。</li>
+        <li data-page-node-id="klY481nE3Y7fcEMl1qcceE">如果烟花因天气取消，当天看 APP 公告，可转到室内剧场补玩项目，或按官方退改规则处理。</li>
+        <li data-page-node-id="qq41hOXwLwu0kjQCzzvRjo">手指脚趾发麻、发抖明显时，及时进室内或姜茶站回暖；和同伴约好「城堡广场」作为集合点。</li>
+        <li data-page-node-id="qj75TPfvH9qu9buRpSuIIM">咨询电话：400-166-0006 / 024-24606666。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ending" data-page-node-id="lihv7kH49k0XbBR8Ju7MUG">
+    <img src="fangte-maps/ending.jpg" alt="雪夜城堡与烟花" data-page-node-id="Lq8lXlLPoLosENogWuQkx2">
+    <div class="ending-in" data-page-node-id="3qQbAQgNLBgHH13N3tp9py">
+      <div class="q" data-page-node-id="5CFR0GMXDsGSZBkcqGQWfk">穿暖一点，玩得开心</div>
+      <div class="s" data-page-node-id="ZoLZIjhBWmCvB2wKjsU872">祝跨年快乐，2027 见</div>
+    </div>
+  </div>
+
+  <div class="foot" data-page-node-id="GEPyEtBr6cMdOVWxOCYI22">信息于 2026 年 12 月 30 日联网核对，来源包括沈阳本地宝、沈阳发布、携程 / 去哪儿 / 同程景区页面、中央气象台，园区地图来自「方特旅游」APP。<br data-page-node-id="Ah5sOAL4HMFGmEFshQAI52">营业时间、票价、预约与演出安排以「方特旅游」APP 及景区当日公示为准；路线标注仅作方位参考，以现场导览为准。</div>
+
+  </div>
+
+<script>
+  var maps = [
+    {src:'fangte-maps/1-route.jpg',      name:'路线图（全览）', cap:'官方全览地图 · 已标推荐路线'},
+    {src:'fangte-maps/2-northwest.jpg',  name:'入口 · 恐龙危机', cap:'入口、恐龙危机、方特卡通城堡、飞越极限'},
+    {src:'fangte-maps/3-north.jpg',      name:'北部',           cap:'熊出没历险记、生命之光、大摆锤、聊斋'},
+    {src:'fangte-maps/4-east.jpg',       name:'东部',           cap:'儿童王国、火流星、熊出没剧场'},
+    {src:'fangte-maps/5-center.jpg',     name:'中部',           cap:'方特卡通城堡、海螺湾、神秘河谷、矿山飞车'},
+    {src:'fangte-maps/6-west.jpg',       name:'西侧入口',       cap:'入口、恐龙危机、飞越极限、太空飞梭'}
+  ];
+  var cur = 0;
+  var tabs = document.getElementById('tabs');
+  var thumbs = document.getElementById('thumbs');
+  var big = document.getElementById('big');
+  var cap = document.getElementById('cap');
+
+  maps.forEach(function(m, i){
+    var b = document.createElement('button');
+    b.textContent = m.name;
+    b.onclick = function(){ show(i); };
+    tabs.appendChild(b);
+    var im = document.createElement('img');
+    im.src = m.src;
+    im.alt = m.cap;
+    im.onclick = function(){ show(i); };
+    thumbs.appendChild(im);
+  });
+
+  function show(i){
+    cur = i;
+    big.src = maps[i].src;
+    cap.textContent = maps[i].cap;
+    Array.prototype.forEach.call(tabs.children, function(el,k){ el.className = k===i ? 'on':''; });
+    Array.prototype.forEach.call(thumbs.children, function(el,k){ el.className = k===i ? 'on':''; });
+  }
+  show(0);
+
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lbImg');
+  var lbCnt = document.getElementById('lbCnt');
+  function openLb(i){
+    lbImg.src = maps[i].src;
+    lbCnt.textContent = maps[i].cap + '  (' + (i+1) + '/' + maps.length + ')';
+    lb.classList.add('open');
+  }
+  big.onclick = function(){ openLb(cur); };
+  document.getElementById('lbClose').onclick = function(){ lb.classList.remove('open'); };
+  document.getElementById('lbPrev').onclick = function(){ openLb((cur+maps.length-1)%maps.length); };
+  document.getElementById('lbNext').onclick = function(){ openLb((cur+1)%maps.length); };
+  lb.onclick = function(e){ if(e.target===lb) lb.classList.remove('open'); };
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') lb.classList.remove('open');
+    if(e.key==='ArrowLeft') openLb((cur+maps.length-1)%maps.length);
+    if(e.key==='ArrowRight') openLb((cur+1)%maps.length);
+  });
+
+  // reveal on scroll
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  },{threshold:.06});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+</script>
+</body>
+</html>
